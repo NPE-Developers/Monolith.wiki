@@ -7,6 +7,6 @@
 
 # Eseguire i test
 
-Dalla cartella che contiene il sorgenti di rocket.chat Eseguire quetso comando:  
+Dalla cartella che contiene il codice sorgente di Rocket.Chat Eseguire quetso comando:  
 
 `meteor test-packages --driver-package practicalmeteor:mocha monolith`
