@@ -6,7 +6,7 @@
 |- Monolith
      |- Codice sorgente Monolith, clonato dalla repo 
 ```
-N.B. Le cartelle devono essere esattamente figlie della stessa cartella, e in particolare la cartella che contiene il codice sorgente di monolith deve chiamarsi **esattamente** monolith.
+N.B. Le cartelle devono essere esattamente figlie della stessa cartella, e in particolare la cartella che contiene il codice sorgente di monolith deve chiamarsi **esattamente** `monolith` (_case insensitive_).
 
 **2.** Creare una variabile d'ambiente dal nome `METEOR_PACKAGE_DIRS` che punta alla cartella che contiene le cartelle sopra citate (`Monolith`e `Rocket.chat`).
 
