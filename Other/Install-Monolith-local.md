@@ -1,4 +1,3 @@
-# Come inserire Monolith in un ambiente Rocket.chat locale
 **1.** Creare una struttura delle cartelle come segue
 ```
 |- Rocket.chat
@@ -6,9 +5,11 @@
 |- Monolith
      |- Codice sorgente Monolith, clonato dalla repo 
 ```
-N.B. Le cartelle devono essere esattamente figlie della stessa cartella, e in particolare la cartella che contiene il codice sorgente di monolith deve chiamarsi **esattamente** `monolith` (_case insensitive_).
+N.B. Le cartelle devono essere esattamente figlie della stessa cartella, e in particolare la cartella che contiene il 
+codice sorgente di monolith deve chiamarsi **esattamente** `monolith` (_case insensitive_).
 
-**2.** Creare una variabile d'ambiente dal nome `METEOR_PACKAGE_DIRS` che punta alla cartella che contiene le cartelle sopra citate (`Monolith`e `Rocket.chat`).
+**2.** Creare una variabile d'ambiente dal nome `METEOR_PACKAGE_DIRS` che punta alla cartella che contiene le cartelle 
+sopra citate (`Monolith`e `Rocket.chat`).
 
 **3.** Recarsi nella cartella di Rocket.chat, aprire un terminale e digitare `meteor add monolith`.
 **4.** Una volta aggiunto il pacchetto, se tutto funziona correttamente, apparirà la scritta: 
