@@ -1,6 +1,6 @@
 ```javascript
 // Create a ButtonWidget
-let buttonWidget = new Monolith.Widget.ButtonWidget();
+let buttonWidget = new Monolith.Widget.ButtonWidget;
 
 // Set the dimensions of the button
 buttonWidget.setWidth(100);

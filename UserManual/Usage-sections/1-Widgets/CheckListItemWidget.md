@@ -1,6 +1,6 @@
 ```javascript
 // Create a new CheckListItemWidget
-let checkListItemWidget = new Monolith.Widget.CheckListItemWidget();
+let checkListItemWidget = new Monolith.Widget.CheckListItemWidget;
 
 // Set the text associated with the item
 checkListItemWidget.setText("Click me!");

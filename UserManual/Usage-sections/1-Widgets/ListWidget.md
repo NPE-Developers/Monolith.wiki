@@ -1,6 +1,6 @@
 ```javascript
 // Create the ListWidget
-let listWidget = new Monolith.Widget.ListWidget();
+let listWidget = new Monolith.Widget.ListWidget;
 
 // Add items to the list
 listWidget.addItem("First");

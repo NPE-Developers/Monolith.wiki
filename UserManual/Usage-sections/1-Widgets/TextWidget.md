@@ -1,6 +1,6 @@
 ```javascript
 // Create a TextWidget
-let textWidget = new Monolith.Widget.TextWidget();
+let textWidget = new Monolith.Widget.TextWidget;
 
 // Set the text. Markdown notation is also supported
 textWidget.setText("Foo");

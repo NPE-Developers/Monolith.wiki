@@ -1,6 +1,6 @@
 ```javascript
 // Create a new HorizontalLayout
-let horizontalLayout = new Monolith.Layout.HorizontalLayout();
+let horizontalLayout = new Monolith.Layout.HorizontalLayout;
 
 // Add a widget to the right of the layout
 horizontalLayout.addComponent(myWidget);

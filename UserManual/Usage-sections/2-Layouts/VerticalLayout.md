@@ -1,6 +1,6 @@
 ```javascript
 // Create a new VerticalLayout
-let verticalLayout = new Monolith.Layout.VerticalLayout();
+let verticalLayout = new Monolith.Layout.VerticalLayout;
 
 // Add a widget to the bottom of the layout
 verticalLayout.addComponent(myWidget);
