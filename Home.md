@@ -9,7 +9,7 @@
       * [ButtonWidget](ButtonWidget)
       * [ImageWidget](ImageWidget)
       * [ListWidget](ListWidget)
-      * [CheckListItemWidget](1-CheckListItemWidget)
+      * [CheckListItemWidget](CheckListItemWidget)
       * [Create a new widget](Create-new-widget)
     * [Layouts](Layouts-usage)
 * Other
