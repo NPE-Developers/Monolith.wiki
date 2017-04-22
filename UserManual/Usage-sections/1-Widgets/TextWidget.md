@@ -4,7 +4,7 @@ let textWidget = new Monolith.Widget.TextWidget();
 
 // Set the text. Markdown notation is also supported
 textWidget.setText("Foo");
-textWidget.setText("[Markdown](https://en.wikipedia.org/wiki/Markdown) __is supported__ **too**")
+textWidget.setText("Markdown __is supported__ **too**");
 
 // Set the text color using HEX notation (http://www.color-hex.com/)
 textWidget.setTextColor("#C61A10");

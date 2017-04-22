@@ -15,6 +15,12 @@
       * [HorizontalLayout](UserManual/Usage-sections/2-Layouts/HorizontalLayout.md)
       * [VerticalLayout](UserManual/Usage-sections/2-Layouts/VerticalLayout.md)
       * [Create a custom layout](UserManual/Usage-sections/2-Layouts/Create-custom-layout.md)
+    * [Bubbles](UserManual/Usage-sections/Bubbles-usage.md)
+      * [MarkdownBubble](UserManual/Usage-sections/3-Bubbles/MarkdownBubble.md)
+      * [AlertBubble](UserManual/Usage-sections/3-Bubbles/AlertBubble.md)
+      * [ToDoListBubble](UserManual/Usage-sections/3-Bubbles/ToDoListBubble.md)
+      * [Create a custom bubble](UserManual/Usage-sections/3-Bubbles/Create-custom-bubble.md)
+
 * Other
   * [Installing Monolith](Other/Installing-Monolith-local.md)
   * [Performing tests](Other/Tests.md)
