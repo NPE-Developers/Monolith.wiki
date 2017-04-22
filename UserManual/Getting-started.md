@@ -1,4 +1,4 @@
-To install Monolith you will need the following thigs:
+To install Monolith you will need the following things:
 * an internet connection;
 * the knowledge on how to setup a [Meteor](https://www.meteor.com/) project.
 

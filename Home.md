@@ -4,14 +4,17 @@
   * [Getting started](Getting-started)
   * [Classes structure](Classes-structure)
   * [Usage](Usage)
-    * [Widgets](Widgets-usage)
+    * Widgets
       * [TextWidget](TextWidget)
       * [ButtonWidget](ButtonWidget)
       * [ImageWidget](ImageWidget)
       * [ListWidget](ListWidget)
       * [CheckListItemWidget](CheckListItemWidget)
       * [Create a new widget](Create-new-widget)
-    * [Layouts](Layouts-usage)
+    * Layouts
+      * [HorizontalLayout](HorizontalLayout)
+      * [VerticalLayout](VerticalLayout)
+      * [Create a custom layout](Create-custom-layout)
 * Other
-  * [Installing Monolith](Installing-Monolith-local)
+  * [Installing Monolith on a local Rocket.chat environment](Installing-Monolith-local)
   * [Performing tests](Tests)

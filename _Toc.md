@@ -1,4 +1,4 @@
-* [User manual](UserManual/Monolith.md)
+* User manual
   * [Introduction](UserManual/Introduction.md)
   * [Contents of the guide](UserManual/Contents-of-the-guide.md)
   * [Getting started](UserManual/Getting-started.md)
@@ -10,8 +10,11 @@
       * [ImageWidget](UserManual/Usage-sections/1-Widgets/ImageWidget.md)
       * [ListWidget](UserManual/Usage-sections/1-Widgets/ListWidget.md)
       * [CheckListItemWidget](UserManual/Usage-sections/1-Widgets/1-CheckListItemWidget.md)
-      * [Create a new widget](UserManual/Usage-sections/1-Widgets/Create-new-widget.md)
+      * [Create a new widget](UserManual/Usage-sections/1-Widgets/Create-custom-widget.md)
     * [Layouts](UserManual/Usage-sections/Layouts-usage.md)
-* [Other](Other/Other.md)
+      * [HorizontalLayout](UserManual/Usage-sections/2-Layouts/HorizontalLayout.md)
+      * [VerticalLayout](UserManual/Usage-sections/2-Layouts/VerticalLayout.md)
+      * [Create a custom layout](UserManual/Usage-sections/2-Layouts/Create-custom-layout.md)
+* Other
   * [Installing Monolith](Other/Installing-Monolith-local.md)
   * [Performing tests](Other/Tests.md)

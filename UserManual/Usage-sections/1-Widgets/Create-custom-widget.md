@@ -6,7 +6,7 @@ as follows.
 export class MyWidget extends Monolith.Widget.BaseWidget {
 
     constructor(){
-        this.super(); // You need to call this to create the above hierarchy
+        super(); // You need to call this to create the above hierarchy
         
         // Initialize your widget here
     }
