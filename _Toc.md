@@ -9,7 +9,7 @@
       * [ButtonWidget](UserManual/Usage-sections/1-Widgets/ButtonWidget.md)
       * [ImageWidget](UserManual/Usage-sections/1-Widgets/ImageWidget.md)
       * [ListWidget](UserManual/Usage-sections/1-Widgets/ListWidget.md)
-      * [CheckListItemWidget](UserManual/Usage-sections/1-Widgets/1-CheckListItemWidget.md)
+      * [CheckListItemWidget](UserManual/Usage-sections/1-Widgets/CheckListItemWidget.md)
       * [Create a new widget](UserManual/Usage-sections/1-Widgets/Create-a-custom-widget.md)
     * [Layouts](UserManual/Usage-sections/Layouts-usage.md)
       * [HorizontalLayout](UserManual/Usage-sections/2-Layouts/HorizontalLayout.md)
@@ -22,5 +22,4 @@
       * [Create a custom bubble](UserManual/Usage-sections/3-Bubbles/Create-a-custom-bubble.md)
 
 * Other
-  * [Installing Monolith](Other/Installing-Monolith-local.md)
   * [Performing tests](Other/Tests.md)

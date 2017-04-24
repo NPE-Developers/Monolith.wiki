@@ -21,5 +21,4 @@
       * [ToDoListBubble](ToDoListBubble)
       * [Create a custom bubble](Create-custom-bubble)
 * Other
-  * [Installing Monolith on a local Rocket.chat environment](Installing-Monolith-local)
   * [Performing tests](Tests)

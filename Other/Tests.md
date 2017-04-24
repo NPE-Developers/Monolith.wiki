@@ -1,9 +1,9 @@
-- [Mocha](https://mochajs.org/): Framework nel quale vengono eseguiti i test
-- [Should.js](https://github.com/shouldjs/should.js): Libreria per formulare asserzioni.
-- [Expect.js](https://github.com/LearnBoost/expect.js): Libreria per formulare asserzioni (consigliata).
-- [Chai.js](http://chaijs.com/): Libreria per formulare asserzioni.
+- [Mocha](https://mochajs.org/): framework used to execute the tests
+- [Should.js](https://github.com/shouldjs/should.js): assertion library
+- [Expect.js](https://github.com/LearnBoost/expect.js): assertion library (suggested)
+- [Chai.js](http://chaijs.com/): assertion library
 
-## Eseguire i test
-Dalla cartella che contiene il codice sorgente di Rocket.Chat Eseguire quetso comando:  
+## Running the tests
+In order to run the tests suite, execute the following command inside the folder which contains the Rocket.chat code:
 
 `meteor test-packages --driver-package practicalmeteor:mocha monolith`
