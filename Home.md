@@ -9,7 +9,7 @@
       * [ButtonWidget](ButtonWidget)
       * [ImageWidget](ImageWidget)
       * [ListWidget](ListWidget)
-      * [CheckListItemWidget](Ch       eckListItemWidget)
+      * [CheckListItemWidget](CheckListItemWidget)
       * [Create a new widget](Create-new-widget)
     * Layouts
       * [HorizontalLayout](HorizontalLayout)
