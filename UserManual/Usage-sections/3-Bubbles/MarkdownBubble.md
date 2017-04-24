@@ -7,14 +7,4 @@ markdownBubble.setText("Text with **markdown** __inside__");
 
 // Render the bubble
 markdownBubble.renderView();
-
-
-Monolith.Bubble.addBubble('bubbleType', function(message){
-    // Ritorna bolla costruita
-    
-    bubble = new Monolith.Bubble.MiaBolla(miotest);
-});
 ```
-
-
-Monolith.Bubble.addBubble('bubbleType', function(message)(){)
