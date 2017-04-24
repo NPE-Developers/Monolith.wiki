@@ -25,7 +25,18 @@ if (isChecked){
 
 
 // Set the action to perform on click
-checkListItemWidget.setOnCheckAction(function(){
-    doSomething();
+checkListItemWidget.setOnClick(function(item){
+    // The item parameter represents the view of the item that has been clicked
+    item.setText("New text after click");
 });
+
+// Set the action to perform after a long click (1000 ms)
+checkListItemWidget.setOnLongClick(function(){
+    // The item parameter represents the view of the item that has been clicked
+   item.setText("New text after long click");
+});
+
+
+// Delete the item
+checkListItemWidget.removeOption();
 ```
