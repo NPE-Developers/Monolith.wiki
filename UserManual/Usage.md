@@ -1,7 +1,6 @@
 The following section will provide common-case code snapshots to help you perform the most common operations that can be 
 done using Monolith.
 
-<div style="page-break-before: always !important;"/>
 ## Widgets
 ### TextWidget
 ```javascript
@@ -172,7 +171,6 @@ The default widget's behaviour does **not** let the user use a single widget wit
 If you plan to render the widget's view inside a Rocket.chat room, please create a bubble and add your widget to the 
 bubble, so that the bubble will render it and show it to the user.
 
-<div style="page-break-before: always !important;"/>
 ## Layouts
 ### VerticalLayout
 ```javascript
@@ -246,7 +244,6 @@ let myLayout = new MyLayout();
 // Perform operations with the layout
 ```
 
-<div style="page-break-before: always !important;"/>
 ## Bubbles
 ### MarkdownBubble
 ```javascript
@@ -275,7 +272,6 @@ alertBubble.setMessage("Please check your data");
 alertBubble.renderView();
 ```
 
-<div style="page-break-before: always !important;"/>
 ### ToDoListBubble
 ```javascript
 // Create the ToDoListBubble
@@ -355,7 +351,6 @@ toDoListBubble.setOnItemClick(function(item){
 
 ```
 
-<div style="page-break-before: always !important;"/>
 ### Create a custom bubble
 In order to create a new bubble type you have to do as follows.
 
