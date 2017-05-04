@@ -7,6 +7,9 @@ done using Monolith.
 // Create a TextWidget
 let textWidget = new Monolith.Widget.TextWidget;
 
+// Hide the widget
+textWidget.setVisibility(false); // Default is true, which will show is
+
 // Set the text. Markdown notation is also supported
 textWidget.setText("Foo");
 textWidget.setText("Markdown __is supported__ **too**");
@@ -29,6 +32,9 @@ textWidget.setFormatText(false);
 ```javascript
 // Create the ImageWidget
 let imageWidget = new Monolith.Widget.ImageWidget;
+
+// Hide the widget
+imageWidget.setVisibility(false); // Default is true, which will show is
 
 // Set the image associated with the widget
 imageWidget.setImage("path/to/image.png");
